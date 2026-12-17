@@ -1,0 +1,16 @@
+import './PageHeader.css';
+
+export default function PageHeader({ title, subtitle, icon, children }) {
+  return (
+    <header className="page-header">
+      <div>
+        <h1 className="page-header__title">
+          {icon && <span aria-hidden="true">{icon} </span>}
+          {title}
+        </h1>
+        {subtitle && <p className="page-header__subtitle">{subtitle}</p>}
+      </div>
+      {children && <div className="page-header__actions">{children}</div>}
+    </header>
+  );
+}

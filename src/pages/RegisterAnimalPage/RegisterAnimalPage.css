@@ -1,0 +1,34 @@
+.register-page__layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(260px, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.register-page__feedback { margin-bottom: 1.25rem; }
+
+.register-page__age {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem;
+  align-items: start;
+}
+
+.register-page__preview { position: sticky; top: 90px; }
+
+.register-page__preview-title {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+  color: var(--color-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+@media (max-width: 900px) {
+  .register-page__layout { grid-template-columns: 1fr; }
+  .register-page__preview { position: static; max-width: 420px; }
+}
+
+@media (max-width: 640px) {
+  .register-page .form-actions .tooltip { width: 100%; }
+}
